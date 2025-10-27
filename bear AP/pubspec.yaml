@@ -1,0 +1,18 @@
+
+name: cryptobear
+description: A beautiful Flutter crypto exchange mock app with animated bear.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lottie: ^3.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/bear_animation.json
+dev_dependencies:
+  flutter_lints: ^6.0.0
